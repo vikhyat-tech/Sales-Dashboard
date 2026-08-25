@@ -78,6 +78,4 @@ I am an aspiring Data Analyst, currently developing my skills in Power BI, SQL, 
 
 LinkedIn: linkedin.com/in/vikhyat-gupta-056520223
 
----
-
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback.
