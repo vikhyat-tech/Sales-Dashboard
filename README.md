@@ -56,7 +56,7 @@ Dashboard Preview :
 ![Dashboard Preview 3](3.png)
 ![Dashboard Preview 4](4.png)
 ![Dashboard Preview 5](5.png)
-![Dashboard Preview 6](6filter.png)
+![Dashboard Preview 6](6.png)
 
 💡 What I Learned
 
